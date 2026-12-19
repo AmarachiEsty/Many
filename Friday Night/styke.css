@@ -1,4 +1,5 @@
-/* Cafe colours, font and frame of the page. Dark mode only changes these variables. */
+/* Cafe colours, font and frame of the page. Dark mode only changes
+ these variables. */
 :root {
   --bg: #ffffff;
   --tint: #f7f0ea;
@@ -25,3 +26,8 @@ h1 { font-size: clamp(2.2rem, 5vw, 3.5rem); font-weight: 700; line-height: 1.15;
 .btn-outline-primary:hover {  background: #c1922e; border: var(--brand); color: var(--brand); }
 header {  background: var(--tint); }
 footer {  border-top: 1px solid var(--line); color: var(--muted); }
+.big { font-size: 1.5rem; line-height: 1.5; }
+.project img { border: 1px solid var(--line); border-radius: 8px; }
+.project:hover img { box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12); }
+.project p { color: var(--muted); }
+.project .label { padding-left: 8px; border-left: 4px solid var(--brand); }
