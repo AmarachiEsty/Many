@@ -84,7 +84,13 @@
                     <div class="col-md-3 mb-3"><p class="label">Projects</p></div>
                     <div class="cold-md-9">
                       <h2 class="mb-4">Things i have built</h2>
-                      <div class="row">
+                      <div id="filters" class="mb-4">
+                        <button class="active" onclick="filterProjects('all', this)">All</button>
+                        <button class="active" onclick="filterProjects('stratch', this)">Stratch</button>
+                        <button class="active" onclick="filterProjects('appinventor', this)">MIT App inventor</button>
+                        <button class="active" onclick="filterProjects('web', this)">Web</button>
+                      </div>
+                      <div id="grid" class="row filter-all">
                     <div class="col-md-6 mb-5 project stratch">
                       <img src="pacman.jpg" class="img-fluid mb-3" alt="Pacman game in stratch: Pacman,pills and three ghosts, with blocks that change the score and lives. " loading="lazy">
                       <p class="label mb-1">Game &middot; Stratch</p>
